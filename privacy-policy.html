@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سياسة الخصوصية — كريم ستور (KaremSoft POS)</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0f766e;
+      --border: #e2e8f0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f1f5f9;
+        --muted: #cbd5e1;
+        --accent: #2dd4bf;
+        --border: #334155;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 32px 16px 56px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.75rem; color: var(--accent); }
+    h2 { margin: 24px 0 8px; font-size: 1.1rem; color: var(--accent); }
+    p, li { color: var(--muted); margin: 0 0 8px; }
+    ul { padding-right: 20px; margin: 6px 0 12px; }
+    .meta { font-size: 0.9rem; color: var(--muted); margin-bottom: 20px; }
+    a { color: var(--accent); }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 0.9rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <article class="card">
+      <h1>سياسة الخصوصية</h1>
+      <p class="meta">تطبيق <strong>كريم ستور (KaremSoft POS)</strong> — معرّف الحزمة: <code>com.karemsoft</code> — آخر تحديث: ديسمبر 2026</p>
+
+      <h2>1. البيانات التي يجمعها التطبيق</h2>
+      <p>يجمع تطبيق كريم ستور (KaremSoft POS) بيانات المتجر اللازمة لتشغيل نقطة البيع والمحاسبة فقط: المنتجات، الفواتير، العملاء والموردين، القيود المحاسبية، وإعدادات المتجر. وعند تفعيل المزامنة السحابية يرتبط التطبيق بحساب Google (البريد الإلكتروني والمعرّف الفريد) عبر Firebase Authentication.</p>
+
+      <h2>2. الصلاحيات واستخدامها</h2>
+      <ul>
+        <li><strong>الكاميرا:</strong> لمسح الباركود داخل نقطة البيع والمخزون فقط، ولا تُحفظ أي صور.</li>
+        <li><strong>البلوتوث:</strong> للاتصال بطابعات الفواتير الحرارية (58مم / 80مم) فقط، مع تفعيل وسم <code>neverForLocation</code> دون الوصول إلى الموقع الجغرافي.</li>
+        <li><strong>الإشعارات:</strong> لتنبيهات الاشتراك والتنبيهات التشغيلية المهمة.</li>
+        <li><strong>الإنترنت:</strong> للمزامنة السحابية الآمنة، والتحقق من الترخيص، ومساعد التحليلات.</li>
+      </ul>
+
+      <h2>3. حفظ البيانات والأمان</h2>
+      <p>تُخزَّن بياناتك محلياً على جهازك داخل قاعدة بيانات التطبيق المحمية (مع تعطيل النسخ الاحتياطي التلقائي غير المصرح به)، وعند تفعيل السحابة تُنقل عبر اتصال مشفّر إلى خوادم Google Firebase مع التحقق من صلاحيات المتجر لكل عملية محاسبية وحماية App Check.</p>
+
+      <h2>4. مشاركة البيانات وحقوق المستخدم</h2>
+      <p>لا يبيع التطبيق بياناتك ولا يشاركها مع أي جهة إعلانية أو طرف ثالث لأغراض التسويق. يمكنك تصدير بياناتك أو طلب حذف حساب الدخول السحابي من داخل الإعدادات في أي وقت. ملاحظة: تُحفظ السجلات المالية والقيود المحاسبية المرحّلة الخاصة بالمتجر لأغراض التدقيق القانوني والمحاسبي.</p>
+      <p>لمعلومات خطوات حذف الحساب انظر: <a href="./delete-account.html">صفحة طلب حذف الحساب السحابي</a>.</p>
+
+      <h2>5. التواصل والدعم</h2>
+      <p>لأي استفسار حول الخصوصية أو حذف البيانات، تواصل معنا عبر البريد الإلكتروني: <a href="mailto:abdullah.karem.azazi@gmail.com">abdullah.karem.azazi@gmail.com</a></p>
+
+      <footer>
+        © 2026 كريم ستور (KaremSoft POS)
+      </footer>
+    </article>
+  </main>
+</body>
+</html>

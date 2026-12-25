@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>حذف الحساب السحابي — كريم ستور (KaremSoft POS)</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0f766e;
+      --danger: #b91c1c;
+      --danger-bg: #fef2f2;
+      --border: #e2e8f0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f1f5f9;
+        --muted: #cbd5e1;
+        --accent: #2dd4bf;
+        --danger: #fca5a5;
+        --danger-bg: #450a0a;
+        --border: #334155;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 32px 16px 56px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.7rem; color: var(--accent); }
+    h2 { margin: 22px 0 8px; font-size: 1.1rem; color: var(--accent); }
+    p, li { color: var(--muted); margin: 0 0 8px; }
+    ol, ul { padding-right: 22px; }
+    .notice {
+      background: var(--danger-bg);
+      border: 1px solid var(--danger);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 18px 0;
+      color: var(--danger);
+      font-size: 0.95rem;
+    }
+    .meta { font-size: 0.9rem; color: var(--muted); margin-bottom: 18px; }
+    a { color: var(--accent); }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 0.9rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <article class="card">
+      <h1>طلب حذف الحساب السحابي</h1>
+      <p class="meta">تطبيق <strong>كريم ستور (KaremSoft POS)</strong> — معرّف الحزمة: <code>com.karemsoft</code></p>
+
+      <h2>الطريقة الأولى: الحذف المباشر من داخل التطبيق</h2>
+      <ol>
+        <li>افتح تطبيق <strong>كريم ستور</strong> وتأكد من تسجيل الدخول بحساب Google المراد حذفه.</li>
+        <li>انتقل إلى <strong>الإعدادات</strong> ثم قسم <strong>الخصوصية والشروط وإدارة الحساب</strong>.</li>
+        <li>اضغط على <strong>حذف الحساب السحابي</strong>.</li>
+        <li>اكتب كلمة <strong>حذف</strong> (أو <code>DELETE</code>) ثم اضغط <strong>حذف نهائي</strong>.</li>
+      </ol>
+      <p>قد يطلب منك التطبيق إعادة تسجيل الدخول للتحقق الأمني قبل إتمام الحذف النهائي.</p>
+
+      <h2>الطريقة الثانية: طلب الحذف عبر البريد الإلكتروني</h2>
+      <p>إذا تعذّر عليك الوصول إلى الجهاز أو التطبيق، يمكنك إرسال طلب حذف من نفس البريد الإلكتروني المرتبط بحساب Google إلى:</p>
+      <p><strong><a href="mailto:abdullah.karem.azazi@gmail.com?subject=Account%20Deletion%20Request%20-%20KaremSoft%20POS">abdullah.karem.azazi@gmail.com</a></strong></p>
+      <p>عنوان الرسالة: <code>طلب حذف حساب - KaremSoft POS</code>. يتم التحقق من ملكية الحساب ومعالجة الطلب خلال مدة أقصاها 7 أيام عمل.</p>
+
+      <h2>ما الذي يُحذف وما الذي يُحتفظ به</h2>
+      <ul>
+        <li><strong>يُحذف نهائياً:</strong> هوية تسجيل الدخول الخاصة بك في Firebase Authentication وربط المزامنة السحابية على الجهاز.</li>
+        <li><strong>البيانات المحلية على الجهاز:</strong> تبقى محفوظة محلياً ما لم تقم بحذف بيانات التطبيق أو إلغاء تثبيته من جهازك.</li>
+      </ul>
+
+      <div class="notice">
+        <strong>تنبيه محاسبي وقانوني:</strong> تبقى السجلات المالية والفواتير والقيود المحاسبية المرحّلة وسجلات التدقيق الخاصة بالمتجر محفوظة وفق متطلبات التدقيق المالي والقانوني، ولا تُحذف بحذف حساب الدخول السحابي.
+      </div>
+
+      <p>راجع أيضاً: <a href="./privacy-policy.html">سياسة الخصوصية</a></p>
+
+      <footer>
+        © 2026 كريم ستور (KaremSoft POS)
+      </footer>
+    </article>
+  </main>
+</body>
+</html>

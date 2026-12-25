@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لوحة تحكم المالك — كريم ستور (KaremSoft POS Back-Office)</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">KS</div>
+        <div>
+          <h1>كريم ستور POS</h1>
+          <span>لوحة تحكم المالك (Web Back-Office)</span>
+        </div>
+      </div>
+
+      <nav class="nav" id="sidebarNav">
+        <button data-tab="dashboard" class="active"><span>📊 لوحة المؤشرات</span></button>
+        <button data-tab="invoices"><span>🧾 المبيعات والفواتير</span></button>
+        <button data-tab="inventory"><span>📦 المخزون والنواقص</span><span id="navLowStockBadge" class="badge badge-error" style="display:none">0</span></button>
+        <button data-tab="customers"><span>👥 العملاء والذمم</span></button>
+        <button data-tab="shifts"><span>🛡️ الورديات والتدقيق</span></button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div id="connectionStatus" class="badge badge-warning">وضع المعاينة التجريبي</div>
+        <button id="openFirebaseModalBtn" class="btn btn-gold">ربط Firebase السحابي ☁️</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="topbar-title">
+          <h2 id="storeTitle">كريم ستور — لوحة المالك</h2>
+          <small id="storeSubtitle">مراقبة المبيعات، الأرباح، المخزون، وسجل التدقيق</small>
+        </div>
+        <div class="topbar-actions">
+          <button id="refreshDataBtn" class="btn">تحديث البيانات ↻</button>
+          <button id="toggleThemeBtn" class="btn">تبديل المظهر 🌙</button>
+        </div>
+      </header>
+
+      <section id="viewContainer"></section>
+    </main>
+  </div>
+
+  <!-- Firebase Live Connection Modal -->
+  <div id="firebaseModal" class="modal-backdrop">
+    <div class="modal">
+      <h3 style="margin:0">ربط لوحة المالك بمشروع Firebase السحابي</h3>
+      <p style="margin:0;font-size:12px;color:var(--muted)">
+        الصق إعدادات Firebase Web App (`apiKey`, `authDomain`, `projectId`) ومعرّف المتجر (`storeId`) لقراءة بيانات متجرك مباشرة من قاعدة Firestore المعتمدة.
+      </p>
+      <input id="storeIdInput" placeholder="معرّف المتجر (storeId) — مثال: shop_12345" />
+      <input id="databaseIdInput" value="ai-studio-android-karemsof-d64256f1-fec0-423f-9238-c8a63933cca3" placeholder="معرّف قاعدة Firestore" />
+      <textarea id="firebaseConfigInput" placeholder='{"apiKey":"...","authDomain":"...","projectId":"..."}'></textarea>
+      <div style="display:flex;gap:8px;justify-content:flex-end">
+        <button id="useDemoModeBtn" class="btn">وضع المعاينة</button>
+        <button id="closeFirebaseModalBtn" class="btn">إلغاء</button>
+        <button id="connectFirebaseBtn" class="btn btn-primary">تسجيل الدخول بـ Google والاتصال</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
